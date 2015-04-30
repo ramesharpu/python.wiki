@@ -5,8 +5,8 @@ Python is a general-purpose interpreted, interactive, object-oriented, and high-
 
 ## # Version
 Execute the following command to check the version
-`{code}`
-`$ python -V`
-`Python 2.7.5`
-`{code}`
+{code}
+$ python -V
+Python 2.7.5
+{code}
 
